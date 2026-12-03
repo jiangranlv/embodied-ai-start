@@ -299,3 +299,5 @@ https://playground.mujoco.org/
 
 ## 相关仓库
 https://github.com/TianxingChen/Embodied-AI-Guide
+
+https://github.com/fendouai/awesome-embodied-ai
